@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CV interactivo de Samuel Borràs Pérez" />
+  <title>CV | Samuel Borràs Pérez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <div class="pantalla-cv" data-tema="oscuro">
+    <header class="cabecera">
+      <div class="cabecera-top">
+        <div class="foto-wrap">
+          <img src="img/samuelborras_cv.jpg" alt="Foto de perfil de Samuel Borràs Pérez" class="foto-perfil" />
+        </div>
+
+        <h1 class="titulo-principal"><span>Samuel</span><span>Borràs</span><span>Pérez</span></h1>
+      </div>
+
+      <div class="cabecera-meta">
+        <p class="cargo">Diseñador Gráfico</p>
+        <p class="anio">2026</p>
+      </div>
+
+      <div class="controles-cv" aria-label="Controles del CV">
+        <nav class="menu-secciones" aria-label="Navegación de secciones">
+          <button class="boton-nav" data-ir="perfil">Perfil</button>
+          <button class="boton-nav" data-ir="experiencia">Experiencia</button>
+          <button class="boton-nav" data-ir="competencias">Competencias</button>
+          <button class="boton-nav" data-ir="educacion">Educación</button>
+        </nav>
+        <button id="modo-btn" class="boton-modo" type="button" aria-pressed="false">Modo claro</button>
+      </div>
+    </header>
+
+    <main id="contenido" class="rejilla-cv">
+      <section id="perfil" class="tarjeta" tabindex="0">
+        <div class="cabecera-seccion">
+          <h2>Perfil personal</h2>
+          <button class="desplegar" data-target="perfil-contenido" aria-expanded="false" aria-label="Desplegar sección">▾</button>
+        </div>
+        <div id="perfil-contenido" class="contenido-desplegable">
+          <p>Soy una persona perseverante y creativa, con muchas ganas de aprender y seguir creciendo personal y profesionalmente en el ámbito del Diseño Gráfico.</p>
+          <p>Mi compromiso con el desarrollo continuo me impulsa a buscar nuevas oportunidades para ampliar mis conocimientos y adquirir experiencia en este sector en constante evolución.</p>
+          <p>Creo firmemente en la importancia de la curiosidad, la dedicación y la formación constante para alcanzar mis metas y ofrecer siempre resultados de calidad.</p>
+        </div>
+      </section>
+
+      <section id="experiencia" class="tarjeta" tabindex="0">
+        <div class="cabecera-seccion">
+          <h2>Experiencia laboral</h2>
+          <button class="desplegar" data-target="experiencia-contenido" aria-expanded="false" aria-label="Desplegar sección">▾</button>
+        </div>
+        <div id="experiencia-contenido" class="contenido-desplegable">
+          <h3>Prácticas de Diseño Gráfico — Escola d’Arts Visuals del Prat</h3>
+          <p>Mis funciones y responsabilidades:</p>
+          <ul>
+            <li>Diseño gráfico centrado en publicidad.</li>
+            <li>Creación de carteles para la promoción de exposiciones y campañas de matriculación para cursos regulares y de verano.</li>
+            <li>Participación en reuniones de planificación y desarrollo de estrategias publicitarias.</li>
+            <li>Uso de herramientas de diseño gráfico como Adobe Photoshop, Illustrator, InDesign y otros software relacionados.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="competencias" class="tarjeta" tabindex="0">
+        <div class="cabecera-seccion">
+          <h2>Competencias</h2>
+          <button class="desplegar" data-target="competencias-contenido" aria-expanded="false" aria-label="Desplegar sección">▾</button>
+        </div>
+        <div id="competencias-contenido" class="contenido-desplegable">
+          <ul class="lista-col">
+            <li>Colaborativo</li><li>Comprometido</li><li>Organizado</li><li>Meticuloso</li><li>Dinámico</li>
+            <li>Buen comunicador</li><li>Resiliente</li><li>Creativo</li><li>Resolutivo</li><li>Eficiente</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="programas" class="tarjeta" tabindex="0">
+        <div class="cabecera-seccion">
+          <h2>Conocimiento sobre programas</h2>
+          <button class="desplegar" data-target="programas-contenido" aria-expanded="false" aria-label="Desplegar sección">▾</button>
+        </div>
+        <div id="programas-contenido" class="contenido-desplegable">
+          <div class="linea-programa"><span>Photoshop</span><div class="barra"><div class="nivel" style="width:87%"></div></div></div>
+          <div class="linea-programa"><span>Illustrator</span><div class="barra"><div class="nivel" style="width:84%"></div></div></div>
+          <div class="linea-programa"><span>InDesign</span><div class="barra"><div class="nivel" style="width:81%"></div></div></div>
+          <div class="linea-programa"><span>Figma</span><div class="barra"><div class="nivel" style="width:74%"></div></div></div>
+          <div class="linea-programa"><span>AfterEffects</span><div class="barra"><div class="nivel" style="width:71%"></div></div></div>
+          <div class="linea-programa"><span>PremierePro</span><div class="barra"><div class="nivel" style="width:76%"></div></div></div>
+        </div>
+      </section>
+
+      <section id="idiomas" class="tarjeta" tabindex="0">
+        <div class="cabecera-seccion">
+          <h2>Idiomas</h2>
+          <button class="desplegar" data-target="idiomas-contenido" aria-expanded="false" aria-label="Desplegar sección">▾</button>
+        </div>
+        <div id="idiomas-contenido" class="contenido-desplegable">
+          <p>Español: Nativo</p>
+          <p>Catalán: Nativo</p>
+          <p>Inglés: Estudiante de nivel avanzado</p>
+        </div>
+      </section>
+
+      <section id="educacion" class="tarjeta" tabindex="0">
+        <div class="cabecera-seccion">
+          <h2>Educación</h2>
+          <button class="desplegar" data-target="educacion-contenido" aria-expanded="false" aria-label="Desplegar sección">▾</button>
+        </div>
+        <div id="educacion-contenido" class="contenido-desplegable">
+          <p>Formación de grado medio: Técnico en asistencia al producto gráfico interactivo — CIC Cicles Formatius</p>
+          <p>Formación de grado superior (en curso): Gráfica Publicitaria — CIC Cicles Formatius</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie" id="contacto">
+      <p><strong>Información de contacto</strong> · Teléfono: <a href="tel:+34696868134">+34 696 86 81 34</a> · Email: <a href="mailto:samuelborras.design@gmail.com">samuelborras.design@gmail.com</a></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
